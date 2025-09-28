@@ -1,0 +1,7 @@
+requests
+torch
+torchvision
+opencv-python
+ultralytics  # For YOLOv5
+Pillow
+numpy
